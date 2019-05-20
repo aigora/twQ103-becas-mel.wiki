@@ -18,7 +18,7 @@ En el caso de que escojas bachillerato, los datos pedidos serán los mismos, al 
 
 ## Calcular la beca
  De nuevo, habrá que elegir el tipo de beca de interés. Según el número de miembros en la unidad familiar (hemos considerado hasta 3) aparecerán unos intervalos correspondientes a los 3 umbrales entre los que habrá que elegir el propio en función de su renta anual. A continuación, según el umbral seleccionado se requerirán unos datos u otros para, finalmente, mostrar la cuantía aproximada de la beca solicitada. 
-![](https://github.com/aigora/twQ103-becas-mel/blob/master/Images/Menu3.png)
+![](https://github.com/aigora/twQ103-becas-mel/blob/master/Images/Menu%203.png)
 
 **CODIGO UTILIZADO**: los intervalos correspondientes a los umbrales los hemos introducido en una estructura de vectores. Los cálculos de cada beca se realizan en funciones respectivas que devuelven el importe de tu beca en función de tus características.
 
