@@ -1,6 +1,6 @@
 # BECAS MEL
 
-![](https://github.com/aigora/twQ103-becas-mel/blob/master/Images/logo.png)
+                ![](https://github.com/aigora/twQ103-becas-mel/blob/master/Images/logo.png)
 
 El ministerio de educación quiere desarrollar una aplicación la cual te permita solicitar y calcular becas. Para ello, la empresa necesita disponer de información como: nombre y apellidos, DNI, edad, número de familiares, cercanía, renta, etc. 
 
