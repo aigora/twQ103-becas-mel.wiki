@@ -27,3 +27,6 @@ En el caso de que escojas bachillerato, los datos pedidos serán los mismos.
 ## Entrar como administrador
  Por último, el administrador podrá acceder a toda la información almacenada anteriormente en un fichero mediante un usuario y una contraseña.
 
+## Salir del programa
+
+
