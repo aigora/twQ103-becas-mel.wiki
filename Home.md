@@ -18,6 +18,10 @@ En el caso de que escojas bachillerato, los datos pedidos serán los mismos.
 
 ## Calcular la beca
  De nuevo, habrá que elegir el tipo de beca correspondiente. Según el número de miembros aparecerán una serie de umbrales entre los que habrá que elegir en función de su renta anual. A continuación, según el umbral seleccionado se requerirán unos datos u otros para, finalmente, mostrar la cuantía aproximada de la beca solicitada. 
+![](https://github.com/aigora/twQ103-becas-mel/blob/master/Images/Menu3.png)
+
+**CODIGO UTILIZADO**:
+
 ## Atención personalizada
  En esta opción, el usuario dispondrá de información de la empresa para poder contactar con nosotros de manera mas efectiva.
 ## Entrar como administrador
