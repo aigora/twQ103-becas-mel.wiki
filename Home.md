@@ -35,6 +35,8 @@ En el caso de que escojas bachillerato, los datos pedidos serán los mismos.
 **CODIGO UTILIZADO**:
 
 ## Salir del programa
-Y por ultimo, te permite salir del programa.
+Y por último, te permite salir del programa.
+
+![](https://github.com/aigora/twQ103-becas-mel/blob/master/Images/Menu%206.png)
 
 
