@@ -29,11 +29,12 @@ En el caso de que escojas bachillerato, los datos pedidos serán los mismos.
 **CODIGO UTILIZADO**:
 
 ## Entrar como administrador
- Por último, el administrador podrá acceder a toda la información almacenada anteriormente en un fichero mediante un usuario y una contraseña.
+ Si eres administrador podrás acceder a toda la información almacenada anteriormente en un fichero mediante un usuario y una contraseña.
 ![](https://github.com/aigora/twQ103-becas-mel/blob/master/Images/Menu%205.png)
 
 **CODIGO UTILIZADO**:
 
 ## Salir del programa
+Y por ultimo, te permite salir del programa.
 
 
