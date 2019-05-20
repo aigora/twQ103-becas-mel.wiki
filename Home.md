@@ -5,6 +5,9 @@
 El ministerio de educación quiere desarrollar una aplicación la cual te permita solicitar y calcular becas. Para ello, la empresa necesita disponer de información como: nombre y apellidos, DNI, edad, número de familiares, cercanía, renta, etc. 
 
 El objetivo de este trabajo es realizar un programa que permita solicitar y calcular las becas. Además contiene la opción de entrar como administrador. Para ello, el programa mostrará al usuario un menú con las siguientes opciones:
+
+![](https://github.com/aigora/twQ103-becas-mel/blob/master/Images/Menu%201.png)
+
 ## Solicitar una beca
  En primer lugar se puede elegir entre dos tipos de becas: la de bachillerato y la universitaria. A continuación, se solicitarán una serie de datos que serán almacenados. Éstos serán valorados por los administradores, quiénes decidirán el importe de su beca.
 ## Calcular la beca
