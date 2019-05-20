@@ -2,13 +2,13 @@
 
 El ministerio de educación quiere desarrollar una aplicación la cual te permita solicitar y calcular becas. Para ello, la empresa necesita disponer de información como: nombre y apellidos, DNI, edad, número de familiares, cercanía, renta, etc. 
 
-El objetivo de este trabajo es realizar un programa que permita solicitar y calcular las becas. Ademas contiene la opción de entrar como administrador. Para ello,el programa mostrara al usuario un menú con las siguientes opciones:
+El objetivo de este trabajo es realizar un programa que permita solicitar y calcular las becas. Además contiene la opción de entrar como administrador. Para ello, el programa mostrará al usuario un menú con las siguientes opciones:
 ## Solicitar una beca
- En primer lugar se puede elegir entre dos tipos de becas:la de bachillerato y la universitaria. A continuación, se solicitaran una serie de datos que será almacenado para el estudio de los mismos. Los datos serán valorados por los administradores, quien decidirá el importe de su beca.
+ En primer lugar se puede elegir entre dos tipos de becas: la de bachillerato y la universitaria. A continuación, se solicitarán una serie de datos que serán almacenados. Éstos serán valorados por los administradores, quiénes decidirán el importe de su beca.
 ## Calcular la beca
- De nuevo, habrá que elegir el tipo de beca correspondiente. Después, se solicita el numero de miembros por lo que le aparecerá una serie de umbrales. En función, de su renta anual se seleccionara un umbral
+ De nuevo, habrá que elegir el tipo de beca correspondiente. Según el número de miembros aparecerán una serie de umbrales entre los que habrá que elegir en función de su renta anual. A continuación, según el umbral seleccionado se requerirán unos datos u otros para, finalmente, mostrar la cuantía aproximada de la beca solicitada. 
 ## Atención personalizada
  En esta opción, el usuario dispondrá de información de la empresa para poder contactar con nosotros de manera mas efectiva.
 ## Entrar como administrador
- Por ultimo, el administrador podrá acceder a toda la información almacenada anteriormente en un fichero mediante un usuario y una contraseña.
+ Por último, el administrador podrá acceder a toda la información almacenada anteriormente en un fichero mediante un usuario y una contraseña.
 
