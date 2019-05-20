@@ -1,12 +1,6 @@
 # BECAS MEL
 
-El ministerio de educación quiere desarrollar una aplicación la cual te permita solicitar y calcular becas. Para ello, la empresa necesita disponer de la siguiente información:
--Nombre y apellidos
--DNI
--Edad
--Numero de familiares
--Cercanía
--Renta
+El ministerio de educación quiere desarrollar una aplicación la cual te permita solicitar y calcular becas. Para ello, la empresa necesita disponer de información como: nombre y apellidos, DNI, edad, número de familiares, cercanía, renta, etc. 
 
 El objetivo de este trabajo es realizar un programa que permita solicitar y calcular las becas. Ademas contiene la opción de entrar como administrador. Para ello,el programa mostrara al usuario un menú con las siguientes opciones:
 ## Solicitar una beca
