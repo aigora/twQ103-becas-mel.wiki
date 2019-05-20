@@ -1,5 +1,7 @@
 # BECAS MEL
 
+![](https://github.com/aigora/punto_inicio/blob/master/images/logo.png)
+
 El ministerio de educación quiere desarrollar una aplicación la cual te permita solicitar y calcular becas. Para ello, la empresa necesita disponer de información como: nombre y apellidos, DNI, edad, número de familiares, cercanía, renta, etc. 
 
 El objetivo de este trabajo es realizar un programa que permita solicitar y calcular las becas. Además contiene la opción de entrar como administrador. Para ello, el programa mostrará al usuario un menú con las siguientes opciones:
