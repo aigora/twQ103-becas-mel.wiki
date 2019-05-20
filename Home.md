@@ -10,6 +10,10 @@ El objetivo de este trabajo es realizar un programa que permita solicitar y calc
 
 ## Solicitar una beca
  En primer lugar se puede elegir entre dos tipos de becas: la de bachillerato y la universitaria. A continuación, se solicitarán una serie de datos que serán almacenados. Éstos serán valorados por los administradores, quiénes decidirán el importe de su beca.
+
+![](https://github.com/aigora/twQ103-becas-mel/blob/master/Images/Menu%202.png)
+En el caso de que escogas bachillerato, los datos pedidos serán los mismos.
+
 ## Calcular la beca
  De nuevo, habrá que elegir el tipo de beca correspondiente. Según el número de miembros aparecerán una serie de umbrales entre los que habrá que elegir en función de su renta anual. A continuación, según el umbral seleccionado se requerirán unos datos u otros para, finalmente, mostrar la cuantía aproximada de la beca solicitada. 
 ## Atención personalizada
