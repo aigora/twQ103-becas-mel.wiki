@@ -26,9 +26,13 @@ En el caso de que escojas bachillerato, los datos pedidos serán los mismos.
  En esta opción, el usuario dispondrá de información de la empresa para poder contactar con nosotros de manera mas efectiva.
 ![](https://github.com/aigora/twQ103-becas-mel/blob/master/Images/Menu%204.png)
 
+**CODIGO UTILIZADO**:
+
 ## Entrar como administrador
  Por último, el administrador podrá acceder a toda la información almacenada anteriormente en un fichero mediante un usuario y una contraseña.
 ![](https://github.com/aigora/twQ103-becas-mel/blob/master/Images/Menu%205.png)
+
+**CODIGO UTILIZADO**:
 
 ## Salir del programa
 
